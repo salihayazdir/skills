@@ -2,7 +2,8 @@
 # Links the skills in this repo into ~/.claude/skills.
 #   ./install.sh          links every type
 #   ./install.sh dev      links only the types you name
-# Safe to run again. It never replaces anything that isn't a link to this repo.
+# Safe to run again. It repairs broken links but never replaces a working skill
+# that comes from somewhere else.
 set -euo pipefail
 
 repo="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
@@ -36,7 +37,11 @@ for type in "$@"; do
     link="$target/$name"
     if [ -L "$link" ] && [ "$(readlink "$link")" = "$skill" ]; then
       echo "ok       $name"
-    elif [ -e "$link" ] || [ -L "$link" ]; then
+    elif [ -L "$link" ] && [ ! -e "$link" ]; then
+      rm "$link"
+      ln -s "$skill" "$link"
+      echo "repaired $name"
+    elif [ -e "$link" ]; then
       echo "skipped  $name: $link already exists and isn't a link to $skill" >&2
       problems=1
     else
