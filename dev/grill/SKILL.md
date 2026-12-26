@@ -24,6 +24,8 @@ The intention guides the design; it never adds work. Use it to check that what i
 
 Read the code and any material the user pointed to before asking. Never ask for something you can find out yourself.
 
+If the project records its direction (its purpose, lasting decisions and what is not decided yet), read that too. Tell the user when the idea conflicts with it or depends on something that isn't decided. Bring up a better way to serve the purpose if you see one, but don't try to reopen what is marked firm.
+
 - **Ask** about choices that are hard to undo or that change what the user gets: stored data, public interfaces, access rights, core dependencies, visible behaviour.
 - **Decide yourself** on what is easy to change later, such as names, layout and internal structure.
 
@@ -53,3 +55,5 @@ Put it in the chat, short enough that the user will read all of it. Use the head
 Whoever builds from this will build all of it and nothing more, without checking in, so remove anything vague enough to be read two ways.
 
 Ask the user to approve or correct it. Once it is approved, suggest what fits the size of the work: building it straight away, or running `/spec` first to write a file for another agent. Don't start either one yourself.
+
+If a decision made here should guide later work too, name it and suggest `/direction` to record it. Approving the spec is not approval to record it.

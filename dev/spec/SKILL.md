@@ -21,7 +21,7 @@ What the user approved is fixed. If the code shows that part of it won't work, o
 
 ## Work out the how
 
-Read the code this touches until you know how it works today and what will change.
+Read the code this touches until you know how it works today and what will change. Read the project's direction too, if it records one. If the work conflicts with it or depends on something not decided yet, settle that with the user now, because the builder won't stop to ask.
 
 Write down what the builder can't work out alone, or could reasonably get wrong:
 
