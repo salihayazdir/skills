@@ -19,14 +19,14 @@ The approval has to be for recording it. Agreeing with an idea in conversation o
 
 ## What belongs here
 
-Record what should still guide the work after the current piece is finished:
+This is a direction, not a spec. It says where the project is going and why, and leaves how to get there to the specs and the people doing the work. Record what should still guide the work after the current piece is finished:
 
 - **Purpose**: who it is for, what success means, and what matters more when two goals conflict.
 - **Direction**: where it is heading, and what it is not meant to become.
 - **Decisions**: choices that affect future work, each with its reason in a line.
-- **Not decided yet**: open questions that matter later, each with what it affects and, if known, when it has to be settled.
+- **Not decided yet**: open questions that matter later. Naming the question is usually enough; add what it affects or when it has to be settled only if the user said so and it matters.
 
-Use only the parts that have something to say. Leave out what the code already shows, what matters only to one piece of work (that goes in its spec), and secrets or customer data.
+Use only the parts that have something to say. Leave out how a thing works in detail (steps, edge cases, exact behaviour), what the code already shows, what matters only to one piece of work, and secrets or customer data. If a line would have to change when only the implementation changes, it is too specific.
 
 A decision is in one of two states:
 
@@ -37,9 +37,11 @@ Only the user makes a decision firm, or settles something that is not decided ye
 
 ## Draft it
 
-Read what the project already says about its direction, and enough of its documents and code to notice where they disagree. Take the content from what the user has told you. If you find something in the code that looks like a decision, ask whether it is one; it may be an accident.
+Read what the project already says about its direction, and enough of its documents and code to notice where they disagree. Take the content from what the user has told you, and stay at the level they said it: one sentence from them is usually one or two lines in the record. Don't add rules they didn't mention or work out the consequences for them. If you find something in the code that looks like a decision, ask whether it is one; it may be an accident.
 
-Tell the user about gaps that matter: a missing reason, two items that conflict, something the project no longer follows. Never make up a reason. Ask for it, or record the item without one.
+Tell the user about gaps that matter: a missing reason, two items that conflict, something the project no longer follows. A detail that hasn't been worked out is not a gap; leave it for the spec. When a new decision unsettles an old one, offer to leave the matter open rather than proposing a new rule for it. Never make up a reason. Ask for it, or record the item without one.
+
+Look at the direction itself from other angles too: another way to reach the same goal, an assumption it rests on, something it would make harder later. If one could change the user's mind, raise it in the conversation, briefly and apart from the draft. Keep it about where the project is heading, not how the details work. It goes in the record only if the user takes it up.
 
 Write plainly and briefly, in the project's own terms. Everyone who works on the project will read this, so each line has to be worth it.
 
