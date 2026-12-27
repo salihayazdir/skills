@@ -19,14 +19,15 @@ The approval has to be for recording it. Agreeing with an idea in conversation o
 
 ## What belongs here
 
-This is a direction, not a spec. It says where the project is going and why, and leaves how to get there to the specs and the people doing the work. Record what should still guide the work after the current piece is finished:
+This is a direction, not a spec. It says where the project is going and why, and leaves the details of how to get there to the specs and the people doing the work. Record what should still guide the work after the current piece is finished:
 
 - **Purpose**: who it is for, what success means, and what matters more when two goals conflict.
 - **Direction**: where it is heading, and what it is not meant to become.
+- **Scale and approach**: how big it is meant to get, and the main idea of how the system is designed, when these hold for all the work and not only the current piece.
 - **Decisions**: choices that affect future work, each with its reason in a line.
 - **Not decided yet**: open questions that matter later. Naming the question is usually enough; add what it affects or when it has to be settled only if the user said so and it matters.
 
-Use only the parts that have something to say. Leave out how a thing works in detail (steps, edge cases, exact behaviour), what the code already shows, what matters only to one piece of work, and secrets or customer data. If a line would have to change when only the implementation changes, it is too specific.
+Use only the parts that have something to say. Leave out how a thing works in detail (steps, edge cases, exact behaviour), what the code already shows, what matters only to one piece of work, and secrets or customer data. If a line would have to change when the code is rewritten but the overall design stays the same, it is too specific.
 
 A decision is in one of two states:
 
