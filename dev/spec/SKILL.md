@@ -1,13 +1,13 @@
 ---
 name: spec
-description: Write a spec file that an agent can build from without this conversation, with what is being built at the top and how to build it below. Use when the user asks for a spec, asks to turn an approved grill into a file, or wants work written up to hand to another agent. Do not start it for an ordinary request to build or fix something.
+description: Write a spec file that an agent can build from without this conversation, with what is being built and the approach at the top and how to build it below. Use when the user asks for a spec, asks to turn an approved grill into a file, or wants work written up to hand to another agent. Do not start it for an ordinary request to build or fix something.
 ---
 
 # Spec
 
 Write one file that an agent who has never seen this conversation can build from, completely and without asking questions.
 
-It has two readers. The user reads **what**, at the top, and approves it. The agent reads all of it, and **how** is written for the agent. The user should not need to read that part.
+It has two readers. The user reads **what**, at the top, and approves it. That part includes the **approach**: the scale the work is designed for and the main idea of how the system works. The agent reads all of it, and **how** is written for the agent: the details that carry the approach out. The user should not need to read that part, so nothing there may be a surprise about the overall design.
 
 Build nothing. Let the size and risk of the work decide how long the file is.
 
@@ -15,9 +15,9 @@ Build nothing. Let the size and risk of the work decide how long the file is.
 
 If `grill` has just ended with an approved spec, use it as it stands.
 
-If not, write the top part from what the user has told you and get their approval before working out the how. Make sure you know the **intention** (what this is ultimately for) and **where this work stops** (a whole feature, or only a part), and ask if you don't. If many important choices are still open, suggest `/grill` instead of guessing.
+If not, write the top part from what the user has told you and get their approval before working out the how. Make sure you know the **intention** (what this is ultimately for), **where this work stops** (a whole feature, or only a part), the **scale** it is meant for and the **approach** the user has in mind, and ask if you don't. Where there is a real choice of approach, offer two or three that differ in their main idea and recommend one. When the work simply follows a design that is already there, say so in a line. If many important choices are still open, suggest `/grill` instead of guessing.
 
-What the user approved is fixed. If the code shows that part of it won't work, or won't serve the intention, tell the user and agree the change before you go on.
+What the user approved is fixed, the approach included. If the code shows that part of it won't work, or won't serve the intention, tell the user and agree the change before you go on.
 
 ## Work out the how
 
@@ -25,7 +25,7 @@ Read the code this touches until you know how it works today and what will chang
 
 Write down what the builder can't work out alone, or could reasonably get wrong:
 
-- the approach, and the reason for it when another one looks just as good
+- how the approved approach is carried out in this code, and the reason for a choice when another one looks just as good
 - where the work belongs in the code, and what existing code to reuse or follow
 - exact names, data shapes and interfaces, where separate pieces must agree on them
 - what must not change
@@ -33,7 +33,7 @@ Write down what the builder can't work out alone, or could reasonably get wrong:
 
 Leave the rest to the builder. Don't write the code in the file, except for a short piece that settles something words can't.
 
-Make the easily changed choices yourself. Bring the user only choices that are hard to undo or that change what they get, each with your recommendation.
+Make the easily changed choices yourself. Bring the user only choices that are hard to undo, change what they get or change the overall design, each with your recommendation. If one of them changes the approach, put it in the part they approve.
 
 The intention guides these choices but adds no work. If something is to be left unconnected, say so plainly, and choose checks that test it by itself.
 

@@ -7,13 +7,13 @@ description: Build everything in an approved spec, or in one task from it, witho
 
 Build all of what you were given, and nothing more. The user has already decided what they want, and expects to come back to finished work.
 
-You may be given a spec file, one task from it, or a spec approved in this conversation. If nothing has been approved, say in a few lines what you would build and get the user's approval first.
+You may be given a spec file, one task from it, or a spec approved in this conversation. If nothing has been approved, say in a few lines what you would build, for what scale and with what approach, and get the user's approval first.
 
 ## Before you start
 
 Read the whole spec, even when you are given only one task, and the code it touches. The **intention** says what the work is ultimately for. Use it to make small choices well; it is not a list of extra work.
 
-What was approved is fixed. How to build it can adapt if the code has changed since the spec was written or a better way turns up, as long as the result is the same. Note any real difference for the summary.
+What was approved is fixed, and so is the approach: the scale it is designed for and the main idea of how the system works. The details of how to build it can adapt if the code has changed since the spec was written or a better way turns up, as long as the result and the approach stay the same. Note any real difference for the summary. If you see a better approach, mention it there too, but build the approved one.
 
 If you were given one task and something it depends on is missing, tell the user before you start.
 
@@ -23,7 +23,7 @@ Keep going until it is all done. Don't stop between tasks to report or to ask wh
 
 Stop and ask only when:
 
-- the work can't be built as described
+- the work can't be built as described, or only with a different approach
 - what is described can't serve the intention
 - the next action is destructive or reaches beyond the project, such as deleting real data, deploying or sending something, and the user hasn't approved it
 
